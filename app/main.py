@@ -21,6 +21,7 @@ app.add_middleware(
         "http://127.0.0.1:5173",
         "https://localhost:5173",
         "https://127.0.0.1:5173",
+        "https://modelscope-lite.vercel.app",
     ],
     # Allow Vercel preview/production domains.
     allow_origin_regex=r"https://.*\.vercel\.app",
